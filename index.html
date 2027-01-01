@@ -1,6 +1,275 @@
 <!DOCTYPE html>
 <html lang="ru">
+<style>
+/* ОСНОВА */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:
+        radial-gradient(circle at 15% 10%, #29205c 0, transparent 35%),
+        radial-gradient(circle at 85% 80%, #142d50 0, transparent 35%),
+        #090b16;
+    color: #e8eaf6;
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+/* ШАПКА */
+header {
+    max-width: 1000px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 55px 20px;
+    border: 1px solid #34365a;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #191b35, #25204a);
+    box-shadow: 0 15px 50px #00000055;
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 52px);
+    background: linear-gradient(90deg, #8b9cff, #d5a5ff);
+    color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+}
+
+/* НАВИГАЦИЯ */
+nav {
+    max-width: 1000px;
+    margin: 0 auto 35px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #17192a;
+    border: 1px solid #30334e;
+    border-radius: 16px;
+}
+
+nav a {
+    color: #bfc6ff;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    background: #45417e;
+    transform: translateY(-3px);
+}
+
+/* ОСНОВНОЙ КОНТЕНТ */
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background: linear-gradient(145deg, #191c30, #131625);
+    border: 1px solid #30344f;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 12px 35px #00000033;
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: #6865b5;
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #aeb8ff;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #c4c8da;
+    margin-bottom: 12px;
+}
+
+/* ССЫЛКИ */
+section a {
+    color: #a9a0ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+section a:hover {
+    color: #e0b5ff;
+    text-decoration: underline;
+}
+
+/* ИЗОБРАЖЕНИЕ */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin-top: 20px;
+    border: 2px solid #45436d;
+    box-shadow: 0 10px 30px #00000055;
+}
+
+/* СПИСКИ */
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    color: #c7cbea;
+    margin: 7px 0;
+}
+
+li::marker {
+    color: #9298ff;
+}
+
+/* ТАБЛИЦА */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #343750;
+}
+
+th {
+    background: #34315d;
+    color: #e2ddff;
+}
+
+td {
+    color: #c9cce0;
+}
+
+tr:hover td {
+    background: #252943;
+}
+
+/* ФОРМА */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #b9c1ff;
+    font-weight: 600;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px 15px;
+    background: #0e1120;
+    color: white;
+    border: 1px solid #414563;
+    border-radius: 10px;
+    font: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #9990ff;
+    box-shadow: 0 0 0 3px #8b80ff22;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #777e9d;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+select {
+    cursor: pointer;
+}
+
+button {
+    padding: 13px 25px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(100deg, #6259d9, #9664df);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #8066e866;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ПОДВАЛ */
+footer {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 25px;
+    text-align: center;
+    color: #858ba8;
+    border-top: 1px solid #30334e;
+}
+
+/* ТЕЛЕФОНЫ */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 12px;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 9px;
+        font-size: 14px;
+    }
+}
+</style>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,7 +292,7 @@
             <p>В будущем научусь создавать сайты.</p>
             <a href="https://google.com">Открыть Google</a>
             <br>
-            <img src="HTML/photo.jpg.png" alt="Моя фотография" width="300">
+            <img src="photo.jpg.png" alt="Моя фотография" width="300">
         </section>
 
         <section id="technologies">
