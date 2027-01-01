@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый сайт</title>
+</head>
+
+<body>
+    <header>
+        <h1>Мой первый сайт</h1>
+    </header>
+    <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#technologies">Технологии</a>
+        <a href="#contact">Связаться со мной</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>Обо мне</h2>
+            <p>Я начинаю изучать HTML.</p>
+            <p>В будущем научусь создавать сайты.</p>
+            <a href="https://google.com">Открыть Google</a>
+            <br>
+            <img src="photo.jpg.png" alt="Моя фотография" width="300">
+        </section>
+
+        <section id="technologies">
+            <h2>Технологии</h2>
+            <ul>
+                <li>
+                    HTML
+                    <ul>
+                        <li>Заголовки</li>
+                        <li>Абзацы</li>
+                        <li>Ссылки</li>
+                        <li>Изображения</li>
+                    </ul>
+                </li>
+                <li>
+                    CSS
+                    <ul>
+                        <li>Цвета</li>
+                        <li>Шрифты</li>
+                        <li>Размеры</li>
+                        <li>Расположение элементов</li>
+                        <li>Фоны</li>
+                    </ul>
+                </li>
+                <li>
+                    JavaScript
+                    <ul>
+                        <li>Переменные</li>
+                        <li>Условия</li>
+                        <li>Циклы</li>
+                        <li>Функция</li>
+                        <li>События</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>Сравнение технологий</h2>
+            <table>
+                <tr>
+                    <th>Название технологии</th>
+                    <th>Чему служит</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Структура</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Дизайн</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Логика и интерактивность</td>
+                </tr>
+            </table>
+        </section>
+        <section id="contact">
+            <h2>Связаться со мной</h2>
+            <form action="" method="post">
+                <label for="username">Ваше имя</label>
+                <input id="username" type="text" placeholder="Ваше имя" name="username">
+                <br>
+                <label for="email">Ваша почта</label>
+                <input id="email" type="email" placeholder="Ваша почта" name="email" required>
+                <br>
+                <textarea name="message" id="" placeholder="Напишите сообщение" required></textarea>
+                <br>
+                <select name="technology" id="" required>
+                    <option value="" disabled selected>Выберите технологию</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="other">Другое</option>
+                </select>
+                <button>Отправить</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Сайт создан в 2027 году</p>
+    </footer>
+</body>
+
+</html>
